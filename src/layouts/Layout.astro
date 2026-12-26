@@ -1,0 +1,119 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const {
+  title,
+  description = 'Tom Duerig — Restored 2005–2008 archive of UCSC particle fluid simulations, UCSD SodaVision & SMORs, and classic tomduerig.com garage builds.',
+} = Astro.props;
+
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+
+const personSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: 'Tom Duerig',
+  url: 'https://tomduerig.com',
+  alumniOf: [
+    { '@type': 'CollegeOrUniversity', name: 'University of California, San Diego' },
+    { '@type': 'CollegeOrUniversity', name: 'University of California, Santa Cruz' },
+  ],
+  sameAs: [
+    'https://github.com/tduerig',
+    'https://www.linkedin.com/in/tom-duerig',
+    'https://www.semanticscholar.org/author/Tom-Duerig/2066508193',
+    'https://www.printables.com/@tduerig',
+  ],
+};
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalURL} />
+    <link rel="alternate" type="application/rss+xml" title="Tom Duerig — Archive &amp; Build Logs" href="/rss.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json" set:html={JSON.stringify(personSchema)} />
+    <script is:inline>
+      (() => {
+        const stored = localStorage.getItem('td-theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const theme = stored || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand-mark" href="/">
+          <span>Tom Duerig</span>
+          <span class="brand-sub">tomduerig.com</span>
+        </a>
+        <nav class="nav-group" aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/archive">Archive</a></li>
+            <li><a href="https://github.com/tduerig" target="_blank" rel="noreferrer">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/tom-duerig" target="_blank" rel="noreferrer">LinkedIn</a></li>
+          </ul>
+          <button id="theme-toggle" class="theme-btn" type="button" aria-label="Toggle color theme">
+            <span id="theme-label">Dark</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>Tom Duerig</strong> · Restored 2005–2008 Archive · Views &amp; weekend builds are my own.
+        </div>
+        <div class="footer-links">
+          <a href="https://github.com/tduerig" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/tom-duerig" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="https://www.semanticscholar.org/author/Tom-Duerig/2066508193" target="_blank" rel="noreferrer">Semantic Scholar</a>
+          <a href="https://www.printables.com/@tduerig" target="_blank" rel="noreferrer">Printables</a>
+          <a href="/rss.xml">RSS</a>
+        </div>
+      </div>
+    </footer>
+
+    <script is:inline>
+      (() => {
+        const btn = document.getElementById('theme-toggle');
+        const label = document.getElementById('theme-label');
+        const sync = () => {
+          const cur = document.documentElement.getAttribute('data-theme') || 'light';
+          if (label) label.textContent = cur === 'dark' ? 'Light' : 'Dark';
+        };
+        sync();
+        btn?.addEventListener('click', () => {
+          const cur = document.documentElement.getAttribute('data-theme') || 'light';
+          const next = cur === 'dark' ? 'light' : 'dark';
+          document.documentElement.setAttribute('data-theme', next);
+          localStorage.setItem('td-theme', next);
+          sync();
+          window.dispatchEvent(new CustomEvent('td-themechange', { detail: { theme: next } }));
+        });
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,189 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Tom Duerig — Restored 2005–2008 Archive">
+  <section class="hero">
+    <div class="container">
+      <p class="hero-eyebrow">Restored 2005–2008 Archive · "It's like a blog, but less so."</p>
+      <h1>Tom Duerig — Vintage Vision, Fluids &amp; Garage Projects.</h1>
+      <p class="hero-lead">
+        Bringing <code>tomduerig.com</code> back online by restoring 20+ years of early projects verbatim in
+        chronological order — from UCSC's 2005 particle fluid simulator and UCSD's 2006 SodaVision &amp; 2007 SMORs
+        object recognition library to 2008's GSXR handlebar wedding ring, DIY carbon fiber, and Pizzagna. New builds
+        are on the workbench.
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#archive">Browse Chronological Archive ↓</a>
+        <a class="btn btn-secondary" href="https://github.com/tduerig" target="_blank" rel="noreferrer">GitHub (@tduerig)</a>
+        <a class="btn btn-secondary" href="https://www.linkedin.com/in/tom-duerig" target="_blank" rel="noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="archive" class="section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">Chronological Order · UCSC (2005) → UCSD (2006–2007) → Classic Site (2008)</p>
+          <h2>From the Archive</h2>
+          <p class="section-note">
+            Every restored post, photo, poster, and converted simulation loop — preserved faithfully while the next
+            generation of builds takes shape.
+          </p>
+        </div>
+        <a href="/rss.xml">Subscribe via RSS →</a>
+      </div>
+
+      <div class="grid-2">
+        <article class="card">
+          <img
+            class="card-photo"
+            src="/images/archive/ucsc2005/fluidVW.jpg"
+            alt="2005 UCSC CMPS 161 particle fluid simulation over a VW profile"
+            loading="lazy"
+          />
+          <span class="card-meta">March 2005 · UCSC CMPS 161 Award Winner</span>
+          <h3><a href="/blog/ucsc-particle-sim-2005" style="color: inherit;">Fluid Dynamics Modeling with Particles</a></h3>
+          <p>
+            Exact look-ahead sphere collisions, quadratic Hooke's-law viscosity springs, comet-tail rendering, 5
+            looping MP4 sims, 24,000-particle Bernoulli wings, and "The reason you shouldn't drive a VW over 100!!!"
+          </p>
+          <div class="card-links">
+            <a href="/blog/ucsc-particle-sim-2005">Watch Restored Sims &amp; Write-Up →</a>
+            <a class="link-subtle" href="https://users.soe.ucsc.edu/~pang/161/w05/submit/projects/tduerig/" target="_blank" rel="noreferrer">Live UCSC Original</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            class="card-photo"
+            src="/images/archive/soda/TomScreenShot.jpg"
+            alt="Original 2006 UCSD SodaVision Star Trek LCARS facial-recognition soda machine screenshot"
+            loading="lazy"
+          />
+          <span class="card-meta">June 2006 · UCSD CSE / Chez Bob</span>
+          <h3><a href="/blog/sodavision-2006" style="color: inherit;">SodaVision (Chez Bob Soda Machine)</a></h3>
+          <p>
+            Star Trek LCARS face-recognition login running on an old car computer inside "the most over-designed soda
+            machine in the world" (7 ms ANN kd-tree, 16-frame election, Discovery Channel &amp; Slashdot).
+          </p>
+          <div class="card-links">
+            <a href="/blog/sodavision-2006">Read 2006 Post &amp; Paper →</a>
+            <a class="link-subtle" href="https://chezbob.ucsd.edu/history.html" target="_blank" rel="noreferrer">Chez Bob History</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            class="card-photo"
+            src="/images/archive/smors/SMORonReNu.jpg"
+            alt="2007 UCSD SMORs 6-stage SUGAR cascade detecting ReNu bottles on a Sunshine Store shelf"
+            loading="lazy"
+          />
+          <span class="card-meta">March 2007 · UCSD Computer Vision</span>
+          <h3><a href="/blog/smors-2007" style="color: inherit;">SMORs: Scalable Multimodal Object Recognition</a></h3>
+          <p>
+            LGPL C++ object-detection library built from cascades of SUGARs (Sobelity, Laplacity, Color/Gabor
+            Histograms, PCA, Fudge) — training in &lt;10 sec vs. Viola-Jones's 4–48 hours for GroZi-120, faces, kittens,
+            and license plates.
+          </p>
+          <div class="card-links">
+            <a href="/blog/smors-2007">Read 2007 Post &amp; Poster →</a>
+            <a class="link-subtle" href="/downloads/SMORs_poster.pdf" target="_blank" rel="noreferrer">Poster PDF</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            class="card-photo"
+            src="/images/archive/GSXRStrippedWeb.jpg"
+            alt="Stripped 1998 GSXR 750 track bike"
+            loading="lazy"
+          />
+          <span class="card-meta">February 3, 2008 · Classic Site</span>
+          <h3><a href="/blog/track-to-street-2008" style="color: inherit;">Track → Street ('98 GSXR 750)</a></h3>
+          <p>
+            Low-impact modification of a '98 GSXR 750 track bike (and a car-sized pile of spare parts) for street use,
+            while still leaving room in the garage to park.
+          </p>
+          <div class="card-links">
+            <a href="/blog/track-to-street-2008">Read Feb 2008 Post (12 photos) →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            class="card-photo"
+            src="/images/archive/alpha-beta-web.jpg"
+            alt="Prototype and final aluminum wedding rings from GSXR handlebar clip-on"
+            loading="lazy"
+          />
+          <span class="card-meta">March 16, 2008 · Classic Site</span>
+          <h3><a href="/blog/wedding-ring-build" style="color: inherit;">Wedding Ring</a></h3>
+          <p>
+            "So, I needed a wedding ring..." Turning an overly long aluminum handlebar clip-on from the '98 GSXR 750
+            (plus one burned-out Dremel and a broken set of calipers) into a lightweight wedding band.
+          </p>
+          <div class="card-links">
+            <a href="/blog/wedding-ring-build">Read Mar 2008 Post (3 photos) →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            class="card-photo"
+            src="/images/archive/ceremony_web.jpg"
+            alt="Wedding at Faultline Brewery on May 24, 2008"
+            loading="lazy"
+          />
+          <span class="card-meta">July 13, 2008 · Classic Site</span>
+          <h3><a href="/blog/july-update-2008" style="color: inherit;">July Update: High Points and High Sides</a></h3>
+          <p>
+            Married May 24th at Faultline Brewery wearing the GSXR clip-on ring — followed by Little Red getting
+            jealous, a high-side, and half a cinderblock on Highway 101.
+          </p>
+          <div class="card-links">
+            <a href="/blog/july-update-2008">Read Jul 2008 Post (5 photos) →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            class="card-photo"
+            src="/images/archive/DSC01264.jpg"
+            alt="DIY vacuum-bagged carbon fiber motorcycle rear cowl"
+            loading="lazy"
+          />
+          <span class="card-meta">July 21, 2008 · Classic Site</span>
+          <h3><a href="/blog/carbon-fiber-2008" style="color: inherit;">Carbon Fiber</a></h3>
+          <p>
+            DIY vacuum-bagged motorcycle cowl using Haynes manuals, Linens 'n Things space-saver bags, wedding-present
+            styrofoam, balsa wood, and lots of clear coat.
+          </p>
+          <div class="card-links">
+            <a href="/blog/carbon-fiber-2008">Read Jul 2008 Post (4 photos) →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img
+            class="card-photo"
+            src="/images/archive/lasagna_in_hand.jpg"
+            alt="Slice of Pizzagna held in hand like pizza"
+            loading="lazy"
+          />
+          <span class="card-meta">November 23, 2008 · Classic Site</span>
+          <h3><a href="/blog/pizzagna" style="color: inherit;">Pizzagna</a></h3>
+          <p>
+            "They said it couldn't be done... I feel like I broke the sound barrier." Complete with paper-towel CAD,
+            pie-tin noodle stamping, all 9 build photos, and Rachael Ray trash talk.
+          </p>
+          <div class="card-links">
+            <a href="/blog/pizzagna">Read Nov 2008 Post (9 photos) →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+</Layout>
