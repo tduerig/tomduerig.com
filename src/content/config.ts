@@ -7,7 +7,7 @@ const blog = defineCollection({
     subtitle: z.string().optional(),
     description: z.string(),
     pubDate: z.coerce.date(),
-    category: z.enum(['Hardware', 'Indie Games', 'AI Research', '3D & Maker', 'Archive']),
+    category: z.enum(['Tinkering', 'Hardware', 'Indie Games', 'AI Research', '3D & Maker', 'Archive']),
     tags: z.array(z.string()).default([]),
     featured: z.boolean().default(false),
   }),
