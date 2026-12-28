@@ -2,22 +2,78 @@
 import Layout from '../layouts/Layout.astro';
 ---
 
-<Layout title="Tom Duerig — Restored 2005–2008 Archive">
+<Layout title="Tom Duerig — Hobby Log &amp; Archives">
   <section class="hero">
     <div class="container">
-      <p class="hero-eyebrow">Restored 2005–2008 Archive · "It's like a blog, but less so."</p>
-      <h1>Tom Duerig — Vintage Vision, Fluids &amp; Garage Projects.</h1>
+      <p class="hero-eyebrow">Hobby Log · "It's like a blog, but less so."</p>
+      <h1>Tom Duerig — Tinkering, 3D Sculpting &amp; Garage Projects.</h1>
       <p class="hero-lead">
-        Bringing <code>tomduerig.com</code> back online by restoring 20+ years of early projects verbatim in
-        chronological order — from UCSC's 2005 particle fluid simulator and UCSD's 2006 SodaVision &amp; 2007 SMORs
-        object recognition library to 2008's GSXR handlebar wedding ring, DIY carbon fiber, and Pizzagna. New builds
-        are on the workbench.
+        A running hobby log of remix culture and playing towards proficiency — from 2005's UCSC particle fluids and
+        2008's handlebar wedding ring to 100+ Blender models, Christmas tree otter ornaments, and whatever rabbit hole
+        is currently on the workbench.
+        <span style="display: block; margin-top: 8px; font-size: 0.92rem; opacity: 0.85;">
+          Day-job AI research lives on <a href="https://www.linkedin.com/in/tom-duerig" target="_blank" rel="noreferrer">LinkedIn</a>
+          and <a href="https://www.semanticscholar.org/author/Tom-Duerig/2066508193" target="_blank" rel="noreferrer">Semantic Scholar</a>;
+          this site is just the hobby log.
+        </span>
       </p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="#archive">Browse Chronological Archive ↓</a>
-        <a class="btn btn-secondary" href="https://github.com/tduerig" target="_blank" rel="noreferrer">GitHub (@tduerig)</a>
-        <a class="btn btn-secondary" href="https://www.linkedin.com/in/tom-duerig" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a class="btn btn-primary" href="/blog/blender-otters-2024">Read Latest: Blender &amp; Christmas Otters →</a>
+        <a class="btn btn-secondary" href="#archive">2005–2008 Archive ↓</a>
+        <a class="btn btn-secondary" href="https://www.printables.com/@tduerig_1516932/models" target="_blank" rel="noreferrer">Printables</a>
       </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-bottom: 18px;">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="section-kicker">Filling In the Log · December 2024</p>
+          <h2>Latest Entry</h2>
+        </div>
+        <a href="/blog">All 9 Posts →</a>
+      </div>
+
+      <article class="card" style="padding: 24px;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; align-items: center;">
+          <div>
+            <a href="/blog/blender-otters-2024">
+              <img
+                class="card-photo"
+                style="margin-bottom: 10px; aspect-ratio: 16 / 10;"
+                src="/images/blog/blender-otters-2024/ornament-festive-star.jpg"
+                alt="Festive Star Otters climbing a Christmas tree to put the star on top"
+              />
+            </a>
+            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px;">
+              <img src="/images/blog/blender-otters-2024/ornament-santa-throne.jpg" alt="Santa Otter in Throne ornament" style="width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:6px;" loading="lazy" />
+              <img src="/images/blog/blender-otters-2024/ornament-gift-otter.jpg" alt="Gift Otter Christmas ornament" style="width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:6px;" loading="lazy" />
+              <img src="/images/blog/blender-otters-2024/ornament-sleigh.jpg" alt="Otters in Sleigh ornament" style="width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:6px;" loading="lazy" />
+              <img src="/images/blog/blender-otters-2024/ornament-bedtime-santa.jpg" alt="Santa Bedtime Otters ornament" style="width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:6px;" loading="lazy" />
+            </div>
+          </div>
+          <div>
+            <span class="card-meta">December 16, 2024 · 3D &amp; Maker · 14 Blender Renders</span>
+            <h3 style="font-size: 1.5rem; margin-top: 6px;">
+              <a href="/blog/blender-otters-2024" style="color: inherit;">
+                My Blender Digression: From MeshMixer Remixes to the Christmas Otter Ornaments
+              </a>
+            </h3>
+            <p>
+              Starting with ridiculous MeshMixer animal mashups (<em>Unicorn Shark</em>, <em>T-Llama-Rex</em>),
+              putting in 100+ models until Blender started feeling like clay (<em>Wall Manatee</em>,
+              <em>Flippy the Flappy Fish</em>, <em>Crabsolotyl</em>), and landing in a five-week post-election
+              otter sculpting marathon — culminating in the 8-piece Christmas tree otter ornament series I'm most
+              proud of.
+            </p>
+            <div class="card-links" style="margin-top: 14px;">
+              <a href="/blog/blender-otters-2024">Read Full Post &amp; See All 8 Ornaments →</a>
+              <a class="link-subtle" href="https://www.printables.com/@tduerig_1516932/models" target="_blank" rel="noreferrer">STLs on Printables</a>
+            </div>
+          </div>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -25,11 +81,11 @@ import Layout from '../layouts/Layout.astro';
     <div class="container">
       <div class="section-head">
         <div>
-          <p class="section-kicker">Chronological Order · UCSC (2005) → UCSD (2006–2007) → Classic Site (2008)</p>
-          <h2>From the Archive</h2>
+          <p class="section-kicker">Chronological Archive · UCSC (2005) → UCSD (2006–2007) → Classic Site (2008)</p>
+          <h2>From the 2005–2008 Archive</h2>
           <p class="section-note">
-            Every restored post, photo, poster, and converted simulation loop — preserved faithfully while the next
-            generation of builds takes shape.
+            Every restored early post, photo, poster, and converted simulation loop — preserved verbatim in
+            chronological order.
           </p>
         </div>
         <a href="/rss.xml">Subscribe via RSS →</a>
